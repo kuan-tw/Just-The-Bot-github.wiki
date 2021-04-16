@@ -1,5 +1,5 @@
 Welcome to the bot wiki!
-[Invite Link ](https://discord.com/oauth2/authorize?client_id=772285245923917862&permissions=0&scope=bot%20applications.commands)
+* [Invite Link ](https://discord.com/oauth2/authorize?client_id=772285245923917862&permissions=0&scope=bot%20applications.commands)
 * [Support Server Link (zh_tw)](https://discord.gg/utpxQN4U5M)
 # Introduction 
 This is a Discord bot Github Development By kuan(kuan🇹🇼#6503), XiaYue(妳看不到我#9996) assisted in ddevelopment, The bot name is "Just The Bot" Abbreviation "JTB", The bot language is Chinese, The bot have Game Tools Info Fun Features 
